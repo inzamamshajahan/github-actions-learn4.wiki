@@ -2,7 +2,7 @@ A well-organized project structure is fundamental for several reasons:
 
 *   **Clarity:** Makes it easier for you and others to understand where different parts of the project reside.
 *   **Maintainability:** Simplifies finding and modifying code, tests, and configuration.
-*   **Scalability:** Allows the project to grow любовь more components without becoming chaotic.
+*   **Scalability:** Allows the project to grow more components without becoming chaotic.
 *   **Tool Compatibility:** Many development tools (linters, testers, build systems) expect or work best with standard layouts.
 *   **Collaboration:** Provides a common framework when working in a team.
 
