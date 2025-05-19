@@ -1,7 +1,3 @@
-Okay, this is an excellent goal! Clear, detailed documentation is invaluable for maintainability, onboarding new developers, and for your own understanding in the future.
-
-Let's break down `src/main.py` in great detail.
-
 ## Documentation for: `src/main.py`
 
 **Overall Purpose:**
