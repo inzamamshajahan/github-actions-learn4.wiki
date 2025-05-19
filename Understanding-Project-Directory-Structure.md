@@ -6,7 +6,7 @@ A well-organized project structure is fundamental for several reasons:
 *   **Tool Compatibility:** Many development tools (linters, testers, build systems) expect or work best with standard layouts.
 *   **Collaboration:** Provides a common framework when working in a team.
 
-The project structure you have is a good example of a modern Python project that adheres to many best practices. Let's break it down:
+Let's break it down:
 
 ---
 
