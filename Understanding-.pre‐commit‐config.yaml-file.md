@@ -1,6 +1,5 @@
 This file is crucial for maintaining code quality and consistency *before* code changes are even committed to the repository.
 
-## Documentation for: `.github/workflows/ci-cd.yml` (Mistake, this should be for `.pre-commit-config.yaml`)
 
 ## Documentation for: `my_python_project/.pre-commit-config.yaml`
 
